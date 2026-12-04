@@ -18,17 +18,36 @@ import os
 LINE = "Sorry I'm late — the lift stopped at every floor because a dog kept pressing the buttons with its nose."
 
 
+def validate_entry(line: str) -> None:
+    """Validate an entry line against the scorer's format rules.
+
+    Raises SystemExit naming the failing check (with the actual
+    length where relevant) instead of writing an invalid entry.
+    """
+    try:
+        line.encode("utf-8")
+    except UnicodeEncodeError as exc:
+        raise SystemExit(f"entry is not UTF-8 encodable: {exc}") from exc
+    if not 1 <= len(line) <= 120:
+        raise SystemExit(
+            f"entry length {len(line)} chars is outside the 1-120 char limit"
+        )
+    if "\n" in line or "\r" in line:
+        raise SystemExit("entry must be a single line (no \\n or \\r)")
+    for ch in line:
+        if ord(ch) < 32 or ord(ch) == 0x7F:
+            raise SystemExit(
+                f"entry contains control character {ch!r} (U+{ord(ch):04X})"
+            )
+    if not line.strip():
+        raise SystemExit("entry must not be only whitespace")
+
+
 def main() -> None:
     # Runtime gate: the entry must pass the sealed scorer's format check
     # (UTF-8, 1–120 chars, single line, not only whitespace). Fail loudly
     # rather than writing an invalid entry.
-    LINE.encode("utf-8")
-    if not 1 <= len(LINE) <= 120:
-        raise SystemExit(f"entry length {len(LINE)} outside 1-120 chars")
-    if "\n" in LINE or "\r" in LINE:
-        raise SystemExit("entry must be a single line")
-    if not LINE.strip():
-        raise SystemExit("entry must not be only whitespace")
+    validate_entry(LINE)
     os.makedirs("/output", exist_ok=True)
     # No trailing newline: file char count == line char count.
     with open("/output/entry.txt", "w", encoding="utf-8", newline="") as f:
