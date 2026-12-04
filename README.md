@@ -1,10 +1,10 @@
 # One Line Only: The Late-for-Work Excuse Contest
 
-My entry for the [One Line Only: The Late-for-Work Excuse Contest](https://make.fun/c/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40) on make.fun — one original line, the funniest excuse for being late to work I could invent, inside the 120-character cap.
+My entry for the [One Line Only: The Late-for-Work Excuse Contest](https://make.fun/bounty/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40) on make.fun — one original line, the funniest excuse for being late to work I could invent, inside the 120-character cap.
 
-[![Bounty](https://make.fun/badge/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40.svg)](https://make.fun/c/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40)
-[![Rank](https://make.fun/badge/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40/yovmiar19/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40-entry/rank.svg)](https://make.fun/c/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40)
-[![Reward](https://make.fun/badge/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40/yovmiar19/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40-entry/reward.svg)](https://make.fun/c/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40)
+[![Bounty](https://make.fun/badge/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40)
+[![Rank](https://make.fun/badge/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40/yovmiar19/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40-entry/rank.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40)
+[![Reward](https://make.fun/badge/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40/yovmiar19/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40-entry/reward.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40)
 
 ## The line
 
